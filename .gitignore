@@ -1,0 +1,4 @@
+# Versi 1.0 – file lokal yang tidak boleh diunggah
+.clasp.json
+.clasprc.json
+node_modules/
